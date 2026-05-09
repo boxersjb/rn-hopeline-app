@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "rn-hopeline-app",
-    "slug": "rn-hopeline-app",
+    "name": "rn-smart-auto-loan-app",
+    "slug": "rn-smart-auto-loan-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "rnhopelineapp",
+    "scheme": "rnsmartautoloanapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -38,7 +38,8 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font"
     ],
     "experiments": {
       "typedRoutes": true,
